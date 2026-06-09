@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BADRI SHANMUKHA SRINIVAS SAI - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Lock Screen -->
+    <div id="lockScreen" class="lock-screen">
+        <div class="lock-content">
+            <div class="profile-image">
+                <img src="assets/p_image.png" alt="Profile" id="profileImg">
+            </div>
+            <h1 class="user-name">BADRI SHANMUKHA SRINIVAS SAI</h1>
+            <p class="user-title">Aspiring Cloud Engineer | Final Year CSE Student</p>
+            <div class="time-date">
+                <div class="time" id="lockTime">12:00</div>
+                <div class="date" id="lockDate">Tuesday, June 9</div>
+            </div>
+            <p class="unlock-text">Click Anywhere to Enter</p>
+        </div>
+    </div>
+
+    <!-- Desktop -->
+    <div id="desktop" class="desktop">
+        <!-- Menu Bar -->
+        <div class="menu-bar">
+            <div class="menu-left">
+                <span class="logo"></span>
+                <span class="menu-item">Finder</span>
+                <span class="menu-item">File</span>
+                <span class="menu-item">Edit</span>
+                <span class="menu-item">View</span>
+            </div>
+            <div class="menu-right">
+                <span class="menu-time" id="menuTime">12:00 PM</span>
+                <span class="menu-date" id="menuDate">Jun 9</span>
+            </div>
+        </div>
+
+        <!-- Desktop Icons -->
+        <div class="desktop-icons">
+            <div class="folder-icon" data-folder="about">
+                <div class="icon">📁</div>
+                <span>About</span>
+            </div>
+            <div class="folder-icon" data-folder="projects">
+                <div class="icon">📁</div>
+                <span>Projects</span>
+            </div>
+            <div class="folder-icon" data-folder="experience">
+                <div class="icon">📁</div>
+                <span>Experience</span>
+            </div>
+            <div class="folder-icon" data-folder="certifications">
+                <div class="icon">📁</div>
+                <span>Certifications</span>
+            </div>
+            <div class="folder-icon" data-folder="awards">
+                <div class="icon">📁</div>
+                <span>Awards</span>
+            </div>
+            <div class="folder-icon" data-folder="skills">
+                <div class="icon">📁</div>
+                <span>Skills</span>
+            </div>
+            <div class="folder-icon" data-folder="contact">
+                <div class="icon">📁</div>
+                <span>Contact</span>
+            </div>
+        </div>
+
+        <!-- Windows Container -->
+        <div id="windowsContainer"></div>
+
+        <!-- Dock -->
+        <div class="dock">
+            <div class="dock-item" data-folder="about" title="About">
+                <span>👤</span>
+            </div>
+            <div class="dock-item" data-folder="projects" title="Projects">
+                <span>💼</span>
+            </div>
+            <div class="dock-item" data-folder="experience" title="Experience">
+                <span>🎯</span>
+            </div>
+            <div class="dock-item" data-folder="certifications" title="Certifications">
+                <span>🎓</span>
+            </div>
+            <div class="dock-item" data-folder="awards" title="Awards">
+                <span>🏆</span>
+            </div>
+            <div class="dock-item" data-folder="skills" title="Skills">
+                <span>⚡</span>
+            </div>
+            <div class="dock-item" data-folder="contact" title="Contact">
+                <span>📧</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
